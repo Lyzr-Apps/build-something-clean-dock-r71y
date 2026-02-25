@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Prompt & System Prompt",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "injection_tester_agent",
+      "type": "Agent",
+      "label": "Prompt Injection Tester",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Injection Analysis Report",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "injection_tester_agent"
+    },
+    {
+      "source": "injection_tester_agent",
+      "target": "output_node"
+    }
+  ]
+}

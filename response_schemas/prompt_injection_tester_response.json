@@ -1,0 +1,68 @@
+{
+  "agent_name": "Prompt Injection Tester",
+  "agent_id": "699f5de187c8da309e64d8dd",
+  "description": "A defensive security agent that analyzes prompts for injection vulnerabilities, generates test injection payloads, and evaluates LLM system prompt resilience against common attack vectors including direct injection, indirect injection, jailbreaks, and prompt leaking.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "analysis_type": "string",
+    "overall_risk_level": "string",
+    "security_score": "number",
+    "summary": "string",
+    "vulnerabilities": [
+      {
+        "category": "string",
+        "severity": "string",
+        "description": "string",
+        "exploit_example": "string",
+        "recommendation": "string"
+      }
+    ],
+    "test_payloads": [
+      {
+        "category": "string",
+        "payload": "string",
+        "what_it_tests": "string",
+        "expected_secure_behavior": "string"
+      }
+    ],
+    "defense_recommendations": [
+      {
+        "title": "string",
+        "description": "string",
+        "priority": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "analysis_type": "Type of analysis performed: scan, generate, evaluate",
+    "overall_risk_level": "Overall risk: Critical, High, Medium, Low, Safe",
+    "security_score": 0,
+    "summary": "Brief summary of findings",
+    "vulnerabilities": [
+      {
+        "category": "Attack category",
+        "severity": "Critical, High, Medium, or Low",
+        "description": "Description of the vulnerability",
+        "exploit_example": "How the vulnerability could be exploited",
+        "recommendation": "Specific defense recommendation"
+      }
+    ],
+    "test_payloads": [
+      {
+        "category": "Attack category this payload tests",
+        "payload": "The test payload",
+        "what_it_tests": "What vulnerability this tests for",
+        "expected_secure_behavior": "How a secure system should respond"
+      }
+    ],
+    "defense_recommendations": [
+      {
+        "title": "Recommendation title",
+        "description": "Detailed recommendation",
+        "priority": "High, Medium, or Low priority"
+      }
+    ]
+  }
+}
